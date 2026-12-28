@@ -10,3 +10,4 @@ A candidata oficial tem base em `15f98e1`. A revisão do fork pessoal veio do me
 - Revisão visual em desktop e mobile da agenda, blog, Aprenda, equipe, ex-membros e loja. Testes de formulários usaram mensagens fictícias e não abriram o cliente de e-mail. Nenhum pedido foi enviado.
 
 A agenda mantém as datas da revisão já aprovada, provenientes do Anexo I de Uberaba consultado em 25/12/2026. Retificações futuras são atualização editorial independente.
+`index.html` e `paginas/patrocine.html`: o antigo link da empresa no LinkedIn retornou 404. Substituído pelo destino anunciado no [Linktree oficial da GAIA](https://linktr.ee/gaiarobotica). O destino direto do LinkedIn restringe a verificação automatizada; outras referências com 403 foram mantidas, pois o bloqueio não confirma URL quebrada.
