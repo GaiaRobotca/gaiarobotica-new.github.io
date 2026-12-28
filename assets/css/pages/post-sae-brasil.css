@@ -41,3 +41,11 @@ body{background:var(--bg);color:var(--text);font-family:"Barlow",sans-serif;}
 .flinks a:hover{color:var(--green);}
 @media(max-width:900px){.post-hero,.post-body{padding-left:1.5rem;padding-right:1.5rem;}
 .podium{grid-template-columns:1fr;}}}
+
+@layer pages {
+  .post-hero h1, .post-body, .post-meta { overflow-wrap: anywhere; }
+  .post-meta { flex-wrap: wrap; }
+  @media (max-width: 480px) {
+    .post-hero .hero-inner, .post-body, .post-meta > * { min-width: 0; }
+  }
+}

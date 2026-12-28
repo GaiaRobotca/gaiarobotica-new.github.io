@@ -69,3 +69,5 @@ blockquote{border-left: 4px solid var(--green); padding: 1.5rem 2rem; margin: 2.
 @media(max-width: 1000px) {.container-leitura{grid-template-columns: 1fr;}
 .sidebar-posts{margin-top: 4rem; position: static;}
 .carousel-slide, .main-image img, .inline-img{height: 300px;}}}
+
+@layer pages { .back-cta p { overflow-wrap: anywhere; } }

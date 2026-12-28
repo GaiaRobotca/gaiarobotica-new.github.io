@@ -1,0 +1,448 @@
+{
+  "year": 2027,
+  "origin": "GaiaRobotca/portal-gaia@781d84aa69cab2bf91ac5daa93f426226a3389dc:uftm-calendar.js",
+  "source": "https://sistemas.uftm.edu.br/integrado/?secret=uftm&to=magic%3A2bf02fb3e3aa9ce05dc5ce95",
+  "verified": "2026-12-25",
+  "events": [
+    {
+      "id": "uftm-2027-1-carnaval",
+      "date": "2027-02-08",
+      "endDate": "2027-02-10",
+      "title": "Recesso de Carnaval",
+      "semester": "2027/1",
+      "audience": "Graduação presencial · sede Uberaba",
+      "time": "",
+      "deadline": false
+    },
+    {
+      "id": "uftm-2027-1-mat-inicio",
+      "date": "2027-02-11",
+      "endDate": "2027-02-11",
+      "title": "Matrícula por disciplinas · 1ª etapa (ICTE)",
+      "semester": "2027/1",
+      "audience": "Veteranos · Engenharia/ICTE",
+      "time": "",
+      "deadline": false
+    },
+    {
+      "id": "uftm-2027-1-mat-restante",
+      "date": "2027-02-13",
+      "endDate": "2027-02-15",
+      "title": "Matrícula por disciplinas · 1ª etapa (ICTE)",
+      "semester": "2027/1",
+      "audience": "Veteranos · Engenharia/ICTE",
+      "time": "",
+      "deadline": true
+    },
+    {
+      "id": "uftm-2027-1-mat-resultado",
+      "date": "2027-02-16",
+      "endDate": "2027-02-16",
+      "title": "Resultado da matrícula · 2ª etapa",
+      "semester": "2027/1",
+      "audience": "Veteranos · Engenharia/ICTE",
+      "time": "",
+      "deadline": false
+    },
+    {
+      "id": "uftm-2027-1-repescagem",
+      "date": "2027-02-17",
+      "endDate": "2027-02-18",
+      "title": "Repescagem on-line · 3ª etapa",
+      "semester": "2027/1",
+      "audience": "Veteranos · Engenharia/ICTE",
+      "time": "",
+      "deadline": true
+    },
+    {
+      "id": "uftm-2027-1-repescagem-resultado",
+      "date": "2027-02-19",
+      "endDate": "2027-02-19",
+      "title": "Resultado da repescagem · 4ª etapa",
+      "semester": "2027/1",
+      "audience": "Veteranos · Engenharia/ICTE",
+      "time": "",
+      "deadline": false
+    },
+    {
+      "id": "uftm-2027-1-validacao",
+      "date": "2027-02-19",
+      "endDate": "2027-02-26",
+      "title": "Validação de matrícula pela coordenação",
+      "semester": "2027/1",
+      "audience": "Veteranos · Engenharia/ICTE",
+      "time": "",
+      "deadline": false
+    },
+    {
+      "id": "uftm-2027-1-uberaba",
+      "date": "2027-03-01",
+      "endDate": "2027-03-02",
+      "title": "Aniversário de Uberaba · feriado e recesso",
+      "semester": "2027/1",
+      "audience": "Graduação presencial · sede Uberaba",
+      "time": "",
+      "deadline": false
+    },
+    {
+      "id": "uftm-2027-1-aulas",
+      "date": "2027-03-03",
+      "endDate": "2027-03-03",
+      "title": "Início das aulas · 2027/1",
+      "semester": "2027/1",
+      "audience": "Graduação presencial · sede Uberaba",
+      "time": "",
+      "deadline": false
+    },
+    {
+      "id": "uftm-2027-1-calouros",
+      "date": "2027-03-03",
+      "endDate": "2027-03-03",
+      "title": "Recepção de calouros",
+      "semester": "2027/1",
+      "audience": "Calouros · sede Uberaba",
+      "time": "",
+      "deadline": false
+    },
+    {
+      "id": "uftm-2027-1-especiais",
+      "date": "2027-03-03",
+      "endDate": "2027-03-03",
+      "title": "Matrícula de alunos especiais no DRCA",
+      "semester": "2027/1",
+      "audience": "Alunos especiais · sede Uberaba",
+      "time": "09:00–17:00",
+      "deadline": false
+    },
+    {
+      "id": "uftm-2027-1-paixao",
+      "date": "2027-03-25",
+      "endDate": "2027-03-27",
+      "title": "Paixão de Cristo · feriado e recesso",
+      "semester": "2027/1",
+      "audience": "Graduação presencial · sede Uberaba",
+      "time": "",
+      "deadline": false
+    },
+    {
+      "id": "uftm-2027-1-cancelamento",
+      "date": "2027-04-05",
+      "endDate": "2027-04-05",
+      "title": "Prazo para cancelar matrícula em componente",
+      "semester": "2027/1",
+      "audience": "Graduação presencial · sede Uberaba",
+      "time": "",
+      "deadline": true
+    },
+    {
+      "id": "uftm-2027-1-tiradentes",
+      "date": "2027-04-21",
+      "endDate": "2027-04-21",
+      "title": "Tiradentes · feriado",
+      "semester": "2027/1",
+      "audience": "Graduação presencial · sede Uberaba",
+      "time": "",
+      "deadline": false
+    },
+    {
+      "id": "uftm-2027-1-trabalhador",
+      "date": "2027-05-01",
+      "endDate": "2027-05-01",
+      "title": "Dia do Trabalhador · feriado",
+      "semester": "2027/1",
+      "audience": "Graduação presencial · sede Uberaba",
+      "time": "",
+      "deadline": false
+    },
+    {
+      "id": "uftm-2027-1-trancamento",
+      "date": "2027-05-03",
+      "endDate": "2027-05-03",
+      "title": "Prazo para solicitar trancamento ao DRCA",
+      "semester": "2027/1",
+      "audience": "Graduação presencial · sede Uberaba",
+      "time": "",
+      "deadline": true
+    },
+    {
+      "id": "uftm-2027-1-extensao",
+      "date": "2027-05-17",
+      "endDate": "2027-05-18",
+      "title": "Dias letivos reservados à extensão",
+      "semester": "2027/1",
+      "audience": "Graduação presencial · sede Uberaba",
+      "time": "",
+      "deadline": false
+    },
+    {
+      "id": "uftm-2027-1-corpus",
+      "date": "2027-05-27",
+      "endDate": "2027-05-29",
+      "title": "Corpus Christi · feriado e recesso",
+      "semester": "2027/1",
+      "audience": "Graduação presencial · sede Uberaba",
+      "time": "",
+      "deadline": false
+    },
+    {
+      "id": "uftm-2027-1-aacc",
+      "date": "2027-06-28",
+      "endDate": "2027-07-09",
+      "title": "Entrega de comprovantes de AACCS e AEXT",
+      "semester": "2027/1",
+      "audience": "Graduação presencial · sede Uberaba",
+      "time": "",
+      "deadline": true
+    },
+    {
+      "id": "uftm-2027-1-fim",
+      "date": "2027-07-10",
+      "endDate": "2027-07-10",
+      "title": "Encerramento do semestre · 2027/1",
+      "semester": "2027/1",
+      "audience": "Graduação presencial · sede Uberaba",
+      "time": "",
+      "deadline": false
+    },
+    {
+      "id": "uftm-2027-1-exames",
+      "date": "2027-07-12",
+      "endDate": "2027-07-16",
+      "title": "Exames finais · 2027/1",
+      "semester": "2027/1",
+      "audience": "Graduação presencial · sede Uberaba",
+      "time": "",
+      "deadline": false
+    },
+    {
+      "id": "uftm-2027-2-mat-inicio",
+      "date": "2027-07-26",
+      "endDate": "2027-07-26",
+      "title": "Matrícula por disciplinas · 1ª etapa (ICTE)",
+      "semester": "2027/2",
+      "audience": "Veteranos · Engenharia/ICTE",
+      "time": "",
+      "deadline": false
+    },
+    {
+      "id": "uftm-2027-2-mat-restante",
+      "date": "2027-07-28",
+      "endDate": "2027-07-29",
+      "title": "Matrícula por disciplinas · 1ª etapa (ICTE)",
+      "semester": "2027/2",
+      "audience": "Veteranos · Engenharia/ICTE",
+      "time": "",
+      "deadline": true
+    },
+    {
+      "id": "uftm-2027-2-mat-resultado",
+      "date": "2027-07-30",
+      "endDate": "2027-07-30",
+      "title": "Resultado da matrícula · 2ª etapa",
+      "semester": "2027/2",
+      "audience": "Veteranos · Engenharia/ICTE",
+      "time": "",
+      "deadline": false
+    },
+    {
+      "id": "uftm-2027-2-repescagem",
+      "date": "2027-07-31",
+      "endDate": "2027-08-01",
+      "title": "Repescagem on-line · 3ª etapa",
+      "semester": "2027/2",
+      "audience": "Veteranos · Engenharia/ICTE",
+      "time": "",
+      "deadline": true
+    },
+    {
+      "id": "uftm-2027-2-repescagem-resultado",
+      "date": "2027-08-02",
+      "endDate": "2027-08-02",
+      "title": "Resultado da repescagem · 4ª etapa",
+      "semester": "2027/2",
+      "audience": "Veteranos · Engenharia/ICTE",
+      "time": "",
+      "deadline": false
+    },
+    {
+      "id": "uftm-2027-2-validacao",
+      "date": "2027-08-02",
+      "endDate": "2027-08-06",
+      "title": "Validação de matrícula pela coordenação",
+      "semester": "2027/2",
+      "audience": "Veteranos · Engenharia/ICTE",
+      "time": "",
+      "deadline": false
+    },
+    {
+      "id": "uftm-2027-2-aulas",
+      "date": "2027-08-02",
+      "endDate": "2027-08-02",
+      "title": "Início das aulas · 2027/2",
+      "semester": "2027/2",
+      "audience": "Graduação presencial · sede Uberaba",
+      "time": "",
+      "deadline": false
+    },
+    {
+      "id": "uftm-2027-2-calouros",
+      "date": "2027-08-02",
+      "endDate": "2027-08-02",
+      "title": "Recepção de calouros",
+      "semester": "2027/2",
+      "audience": "Calouros · sede Uberaba",
+      "time": "",
+      "deadline": false
+    },
+    {
+      "id": "uftm-2027-2-especiais",
+      "date": "2027-08-02",
+      "endDate": "2027-08-02",
+      "title": "Matrícula de alunos especiais no DRCA",
+      "semester": "2027/2",
+      "audience": "Alunos especiais · sede Uberaba",
+      "time": "09:00–17:00",
+      "deadline": false
+    },
+    {
+      "id": "uftm-2027-2-abadia",
+      "date": "2027-08-15",
+      "endDate": "2027-08-15",
+      "title": "Nossa Senhora D’Abadia · feriado municipal",
+      "semester": "2027/2",
+      "audience": "Graduação presencial · sede Uberaba",
+      "time": "",
+      "deadline": false
+    },
+    {
+      "id": "uftm-2027-2-cancelamento",
+      "date": "2027-08-31",
+      "endDate": "2027-08-31",
+      "title": "Prazo para cancelar matrícula em componente",
+      "semester": "2027/2",
+      "audience": "Graduação presencial · sede Uberaba",
+      "time": "",
+      "deadline": true
+    },
+    {
+      "id": "uftm-2027-2-independencia",
+      "date": "2027-09-06",
+      "endDate": "2027-09-07",
+      "title": "Independência do Brasil · feriado e recesso",
+      "semester": "2027/2",
+      "audience": "Graduação presencial · sede Uberaba",
+      "time": "",
+      "deadline": false
+    },
+    {
+      "id": "uftm-2027-2-extensao",
+      "date": "2027-09-23",
+      "endDate": "2027-09-25",
+      "title": "Dias letivos reservados à extensão",
+      "semester": "2027/2",
+      "audience": "Graduação presencial · sede Uberaba",
+      "time": "",
+      "deadline": false
+    },
+    {
+      "id": "uftm-2027-2-trancamento",
+      "date": "2027-09-30",
+      "endDate": "2027-09-30",
+      "title": "Prazo para solicitar trancamento ao DRCA",
+      "semester": "2027/2",
+      "audience": "Graduação presencial · sede Uberaba",
+      "time": "",
+      "deadline": true
+    },
+    {
+      "id": "uftm-2027-2-aparecida",
+      "date": "2027-10-11",
+      "endDate": "2027-10-12",
+      "title": "Nossa Senhora Aparecida · feriado e recesso",
+      "semester": "2027/2",
+      "audience": "Graduação presencial · sede Uberaba",
+      "time": "",
+      "deadline": false
+    },
+    {
+      "id": "uftm-2027-2-servidor",
+      "date": "2027-10-28",
+      "endDate": "2027-10-28",
+      "title": "Dia do Servidor Público · feriado",
+      "semester": "2027/2",
+      "audience": "Graduação presencial · sede Uberaba",
+      "time": "",
+      "deadline": false
+    },
+    {
+      "id": "uftm-2027-2-finados",
+      "date": "2027-11-01",
+      "endDate": "2027-11-02",
+      "title": "Finados · feriado e recesso",
+      "semester": "2027/2",
+      "audience": "Graduação presencial · sede Uberaba",
+      "time": "",
+      "deadline": false
+    },
+    {
+      "id": "uftm-2027-2-republica",
+      "date": "2027-11-15",
+      "endDate": "2027-11-15",
+      "title": "Proclamação da República · feriado",
+      "semester": "2027/2",
+      "audience": "Graduação presencial · sede Uberaba",
+      "time": "",
+      "deadline": false
+    },
+    {
+      "id": "uftm-2027-2-consciencia",
+      "date": "2027-11-20",
+      "endDate": "2027-11-20",
+      "title": "Dia da Consciência Negra · feriado",
+      "semester": "2027/2",
+      "audience": "Graduação presencial · sede Uberaba",
+      "time": "",
+      "deadline": false
+    },
+    {
+      "id": "uftm-2027-2-aacc",
+      "date": "2027-11-22",
+      "endDate": "2027-12-03",
+      "title": "Entrega de comprovantes de AACCS e AEXT",
+      "semester": "2027/2",
+      "audience": "Graduação presencial · sede Uberaba",
+      "time": "",
+      "deadline": true
+    },
+    {
+      "id": "uftm-2027-2-fim",
+      "date": "2027-12-13",
+      "endDate": "2027-12-13",
+      "title": "Encerramento do semestre · 2027/2",
+      "semester": "2027/2",
+      "audience": "Graduação presencial · sede Uberaba",
+      "time": "",
+      "deadline": false
+    },
+    {
+      "id": "uftm-2027-2-exames",
+      "date": "2027-12-14",
+      "endDate": "2027-12-20",
+      "title": "Exames finais · 2027/2",
+      "semester": "2027/2",
+      "audience": "Graduação presencial · sede Uberaba",
+      "time": "",
+      "deadline": false
+    },
+    {
+      "id": "uftm-2027-2-natal",
+      "date": "2027-12-25",
+      "endDate": "2027-12-25",
+      "title": "Natal · feriado",
+      "semester": "2027/2",
+      "audience": "Graduação presencial · sede Uberaba",
+      "time": "",
+      "deadline": false
+    }
+  ]
+}

@@ -118,3 +118,7 @@ main *,main *::before,main *::after{animation:none!important;transition:none!imp
 .learn-grid{gap:1.25rem}
 .learn-body h3{font-size:1.8rem}}
 }
+
+@layer pages {
+  @media (max-width: 480px) { .page-intro h1 { font-size: clamp(1.85rem, 7vw, 2.6rem); overflow-wrap: anywhere; } }
+}

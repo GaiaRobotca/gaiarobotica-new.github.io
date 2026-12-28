@@ -14,6 +14,12 @@
       "description": "Guias de Arduino, inteligência artificial, drones, controle PID e eletrônica. Aprenda robótica na prática com a equipe GAIA da UFTM."
     },
     {
+      "path": "paginas/agenda.html",
+      "legacy": "paginas/agenda.html",
+      "title": "Agenda 2027 — Projeto GAIA · UFTM",
+      "description": "Calendário acadêmico da UFTM, sede Uberaba, com matrículas, aulas, prazos e recessos de 2027."
+    },
+    {
       "path": "paginas/contato.html",
       "legacy": "contato.html",
       "title": "Contato — Projeto GAIA · UFTM",
