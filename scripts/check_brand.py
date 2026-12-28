@@ -6,6 +6,7 @@ from playwright.sync_api import sync_playwright
 import json
 import argparse
 import tempfile
+import os
 
 ROOT=Path(__file__).resolve().parents[1]
 parser=argparse.ArgumentParser(description='Brand accessibility, prefix hosting and shop regression checks')
@@ -27,8 +28,9 @@ Thread(target=server.serve_forever,daemon=True).start()
 base=f'http://127.0.0.1:{server.server_port}/gaiarobotica-new.github.io/'
 results={'axe':[],'layout':[],'requests':[],'shop':[]}
 with sync_playwright() as p:
-    browser=p.chromium.launch()
+    browser=p.chromium.launch(executable_path=os.environ.get('GAIA_BROWSER_PATH'))
     page=browser.new_page(reduced_motion='reduce')
+    page.route('**/*', lambda route: route.continue_() if route.request.url.startswith(base) else route.abort())
     page.on('response',lambda r:results['requests'].append({'url':r.url,'status':r.status}) if r.url.startswith(base) and r.status>=400 else None)
     paths=[x['path'] for x in json.loads((ROOT/'data/site.json').read_text(encoding='utf-8'))['pages']]+['loja/index.html']
     for path in paths:

@@ -21,8 +21,9 @@ def main():
     site = json.loads((ROOT / 'data/site.json').read_text(encoding='utf-8'))
     failures, checks = [], []
     with sync_playwright() as playwright:
-        browser = playwright.chromium.launch()
+        browser = playwright.chromium.launch(executable_path=os.environ.get('GAIA_BROWSER_PATH'))
         page = browser.new_page(viewport={'width': 1440, 'height': 960})
+        page.route('**/*', lambda route: route.continue_() if route.request.url.startswith(BASE) else route.abort())
         current = {'path': ''}
         page.on('pageerror', lambda error: failures.append(f'{current["path"]}: JS: {error}'))
         page.on('response', lambda response: failures.append(f'{current["path"]}: HTTP {response.status} {response.url}') if response.url.startswith(BASE) and response.status >= 400 else None)
@@ -64,7 +65,7 @@ def main():
                     page.keyboard.press('Escape')
                     if toggle.get_attribute('aria-expanded') != 'false':
                         failures.append(f'{current["path"]}: Escape did not close menu')
-                if width in [390, 1440] and path in ['index.html', 'paginas/aprenda.html', 'paginas/contato.html', 'paginas/portal.html', 'artigos/carrinho-bluetooth.html', 'artigos/seguidor-linha.html', 'noticias/fundacao.html']:
+                if width in [390, 1440] and path in ['index.html', 'paginas/agenda.html', 'paginas/ex-membros.html', 'paginas/aprenda.html', 'paginas/contato.html', 'paginas/portal.html', 'artigos/carrinho-bluetooth.html', 'artigos/seguidor-linha.html', 'noticias/fundacao.html']:
                     page.screenshot(path=str(OUTPUT / (path.replace('/', '-') + f'-{width}.png')), full_page=False)
                 checks.append(current['path'])
             print(f'Checked {len(site["pages"])} pages at {width}px', flush=True)

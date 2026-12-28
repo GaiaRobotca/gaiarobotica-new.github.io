@@ -75,3 +75,7 @@ main *,main *::before,main *::after{animation:none!important;transition:none!imp
 .portal-link strong{font-size:1rem}
 .portal-main{padding-top:6.75rem}}
 }
+
+@layer pages {
+  @media (max-width: 480px) { .portal-panel h1 { font-size: clamp(1.85rem, 7vw, 2.6rem); overflow-wrap: anywhere; } }
+}

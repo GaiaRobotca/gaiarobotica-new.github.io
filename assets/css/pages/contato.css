@@ -87,3 +87,7 @@ main *,main *::before,main *::after{animation:none!important;transition:none!imp
 .message-form .page-actions{flex-direction:column}
 .message-form .page-button{width:100%}}
 }
+
+@layer pages {
+  @media (max-width: 480px) { .page-intro h1 { font-size: clamp(1.85rem, 7vw, 2.6rem); overflow-wrap: anywhere; } }
+}

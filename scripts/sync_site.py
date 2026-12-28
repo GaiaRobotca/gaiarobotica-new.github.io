@@ -9,6 +9,7 @@ import json
 import os
 import re
 import unicodedata
+import render_agenda
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -58,7 +59,7 @@ def main():
         r = lambda target: relative(target, path)
         brand = f'''<a class="site-brand" href="{r('index.html')}" aria-label="Projeto GAIA — início"><img src="{r('assets/images/marca/gaia-symbol-dark.svg')}" alt="" width="44" height="44"><span>GAIA<small>PROJETO · UFTM</small></span></a>'''
         links = []
-        for label, target in [('Loja', 'loja/index.html'), ('Sobre', 'index.html#sobre'), ('Projetos', 'index.html#robos'), ('Conquistas', 'index.html#conquistas'), ('Equipe', 'index.html#equipe'), ('Aprenda', 'paginas/aprenda.html'), ('Apoie', 'paginas/patrocine.html'), ('Contato', 'paginas/contato.html')]:
+        for label, target in [('Loja', 'loja/index.html'), ('Sobre', 'index.html#sobre'), ('Projetos', 'index.html#robos'), ('Conquistas', 'index.html#conquistas'), ('Equipe', 'index.html#equipe'), ('Aprenda', 'paginas/aprenda.html'), ('Agenda', 'paginas/agenda.html'), ('Apoie', 'paginas/patrocine.html'), ('Contato', 'paginas/contato.html')]:
             active = ' aria-current="page"' if path == target or (label == 'Aprenda' and path.startswith('artigos/')) or (label == 'Conquistas' and path.startswith('conquistas/')) else ''
             css = ' class="site-contact"' if label == 'Contato' else ''
             target_path, _, anchor = target.partition('#')
@@ -71,7 +72,7 @@ def main():
 <ul class="site-links" id="site-menu">{''.join(links)}</ul>
 </nav></header>
 <noscript><link rel="stylesheet" href="{r('assets/css/no-script.css')}"></noscript>'''
-        footer = f'''<footer class="site-footer"><div class="site-footer-inner"><div>{brand}<p class="footer-description">Projeto GAIA · Robótica e Eletroquad.<br>Universidade Federal do Triângulo Mineiro · Uberaba, MG</p></div><div class="site-footer-links" aria-label="Links do rodapé"><a href="{r('paginas/aprenda.html')}">Aprenda</a><a href="{r('paginas/patrocine.html')}">Apoie o projeto</a><a href="{r('paginas/contato.html')}">Contato</a><a href="https://www.instagram.com/gaia.robotica/" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a href="https://github.com/GaiaRobotca/gaiarobotica-new.github.io" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="{r('paginas/portal.html')}">Todos os links</a></div></div><p class="site-footer-note">GAIA · Desde 2023 · Conhecimento que vira projeto.</p></footer>'''
+        footer = f'''<footer class="site-footer"><div class="site-footer-inner"><div>{brand}<p class="footer-description">Projeto GAIA · Robótica e Eletroquad.<br>Universidade Federal do Triângulo Mineiro · Uberaba, MG</p></div><div class="site-footer-links" aria-label="Links do rodapé"><a href="{r('paginas/aprenda.html')}">Aprenda</a><a href="{r('paginas/agenda.html')}">Agenda 2027</a><a href="https://gaiarobotca.github.io/portal-gaia/">Portal dos membros</a><a href="{r('paginas/patrocine.html')}">Apoie o projeto</a><a href="{r('paginas/contato.html')}">Contato</a><a href="https://www.instagram.com/gaia.robotica/" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a href="https://github.com/GaiaRobotca/gaiarobotica-new.github.io" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="{r('paginas/portal.html')}">Todos os links</a></div></div><p class="site-footer-note">GAIA · Desde 2023 · Conhecimento que vira projeto.</p></footer>'''
         footer = footer.replace('Conhecimento que vira projeto.</p>', f'Conhecimento que vira projeto.{credit}</p>')
         title, desc = escape(page['title'], quote=True), escape(page['description'], quote=True)
         url = escape(base + path, quote=True)
@@ -109,6 +110,10 @@ def main():
         if path == 'index.html':
             cards = [render_member(member, path) for member in members if member['status'] == 'active']
             text = replace_region(text, 'team-members', '<div class="members-grid">\n' + '\n'.join(cards) + '\n</div>')
+        elif path == 'paginas/agenda.html':
+            agenda = json.loads((ROOT / 'data/agenda.json').read_text(encoding='utf-8'))
+            text = replace_region(text, 'agenda-events', render_agenda.render(agenda))
+            text = replace_region(text, 'agenda-source', render_agenda.source(agenda))
         elif path == 'paginas/ex-membros.html':
             cards = [render_member(member, path, former=True) for member in members if member['status'] == 'former']
             text = replace_region(text, 'former-members', '<div class="exmembros-grid">\n' + '\n'.join(cards) + '\n</div>')

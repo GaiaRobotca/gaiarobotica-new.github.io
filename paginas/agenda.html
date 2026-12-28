@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agenda 2027 — Projeto GAIA · UFTM</title>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800;900&amp;family=Barlow:wght@400;500;600;700&amp;family=Space+Mono&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
+<link rel="stylesheet" href="../assets/css/pages/agenda.css">
+<script defer src="../assets/js/site.js"></script>
+<script defer src="../assets/js/pages/agenda.js"></script>
+<!-- page-meta:start -->
+<link rel="icon" type="image/svg+xml" href="../assets/images/marca/gaia-favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/images/marca/gaia-favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../assets/images/marca/gaia-favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../assets/images/marca/gaia-touch-180.png">
+<meta name="description" content="Calendário acadêmico da UFTM, sede Uberaba, com matrículas, aulas, prazos e recessos de 2027.">
+<meta name="theme-color" content="#01195D">
+<link rel="canonical" href="https://gaiarobotca.github.io/gaiarobotica-new.github.io/paginas/agenda.html">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Projeto GAIA — UFTM">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Agenda 2027 — Projeto GAIA · UFTM">
+<meta property="og:description" content="Calendário acadêmico da UFTM, sede Uberaba, com matrículas, aulas, prazos e recessos de 2027.">
+<meta property="og:url" content="https://gaiarobotca.github.io/gaiarobotica-new.github.io/paginas/agenda.html">
+<meta property="og:image" content="https://gaiarobotca.github.io/gaiarobotica-new.github.io/assets/images/social/gaia-preview.png">
+<meta property="og:image:alt" content="Rosto da Gaia, com cabelos e circuitos, sobre azul institucional.">
+<meta property="og:image:width" content="2400">
+<meta property="og:image:height" content="2400">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://gaiarobotca.github.io/gaiarobotica-new.github.io/assets/images/social/gaia-preview-horizontal.png">
+<meta name="twitter:image:alt" content="Rosto da Gaia, com cabelos e circuitos, sobre azul institucional.">
+<!-- page-meta:end -->
+</head>
+<body>
+<!-- shared-header:start -->
+<a class="skip-link" href="#main-content">Pular para o conteúdo</a>
+<header class="site-header"><nav class="site-nav" aria-label="Navegação principal">
+<a class="site-brand" href="../index.html" aria-label="Projeto GAIA — início"><img src="../assets/images/marca/gaia-symbol-dark.svg" alt="" width="44" height="44"><span>GAIA<small>PROJETO · UFTM</small></span></a>
+<button class="site-menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="site-menu">☰</button>
+<ul class="site-links" id="site-menu"><li><a href="../loja/index.html">Loja</a></li><li><a href="../index.html#sobre">Sobre</a></li><li><a href="../index.html#robos">Projetos</a></li><li><a href="../index.html#conquistas">Conquistas</a></li><li><a href="../index.html#equipe">Equipe</a></li><li><a href="aprenda.html">Aprenda</a></li><li><a href="agenda.html" aria-current="page">Agenda</a></li><li><a href="patrocine.html">Apoie</a></li><li><a href="contato.html" class="site-contact">Contato</a></li></ul>
+</nav></header>
+<noscript><link rel="stylesheet" href="../assets/css/no-script.css"></noscript>
+<!-- shared-header:end -->
+<main id="main-content" tabindex="-1" class="agenda-page">
+  <header class="agenda-intro">
+    <p class="agenda-kicker">UFTM · ICTE · Uberaba</p>
+    <h1>Agenda <span>2027</span></h1>
+    <p>Organize seu semestre: matrículas, início das aulas, prazos acadêmicos, recessos e atividades de extensão.</p>
+    <!-- agenda-source:start -->
+<p>Fonte: <a href="https://sistemas.uftm.edu.br/integrado/?secret=uftm&amp;to=magic%3A2bf02fb3e3aa9ce05dc5ce95" target="_blank" rel="noopener noreferrer">Anexo I do calendário acadêmico UFTM · sede Uberaba</a>. Datas importadas do portal GAIA, com fonte registrada em 25/12/2026. Consulte a publicação oficial para alterações e instruções específicas.</p>
+<!-- agenda-source:end -->
+    <a class="btn-o" href="https://gaiarobotca.github.io/portal-gaia/">Portal dos membros</a>
+  </header>
+  <section aria-labelledby="agenda-heading">
+    <h2 id="agenda-heading">Calendário acadêmico</h2>
+    <div class="agenda-filters" id="agenda-filters" hidden>
+      <label>Buscar compromisso<input id="agenda-query" type="search" placeholder="Matrícula, extensão, exames…"></label>
+      <label>Semestre<select id="agenda-semester"><option value="">Todos</option><option value="2027/1">2027/1</option><option value="2027/2">2027/2</option></select></label>
+      <label>Período<select id="agenda-period"><option value="upcoming">Próximos e em andamento</option><option value="all">Ano inteiro</option><option value="past">Encerrados</option></select></label>
+      <label class="agenda-check"><input type="checkbox" id="agenda-deadlines"> Somente prazos</label>
+      <button type="button" class="btn-o" id="agenda-reset">Limpar filtros</button>
+    </div>
+    <p id="agenda-count" role="status"></p>
+    <p id="agenda-empty" hidden>Nenhum compromisso corresponde aos filtros. Experimente outro termo ou veja o ano inteiro.</p>
+    <!-- agenda-events:start -->
+<ul class="agenda-list" id="agenda-list">
+<li class="agenda-event" data-start="2027-02-08" data-end="2027-02-10" data-semester="2027/1" data-deadline="false"><div class="agenda-date"><time datetime="2027-02-08">08/02</time> – <time datetime="2027-02-10">10/02</time></div><div><h2>Recesso de Carnaval</h2><p>Graduação presencial · sede Uberaba</p></div></li>
+<li class="agenda-event" data-start="2027-02-11" data-end="2027-02-11" data-semester="2027/1" data-deadline="false"><div class="agenda-date"><time datetime="2027-02-11">11/02</time></div><div><h2>Matrícula por disciplinas · 1ª etapa (ICTE)</h2><p>Veteranos · Engenharia/ICTE</p></div></li>
+<li class="agenda-event" data-start="2027-02-13" data-end="2027-02-15" data-semester="2027/1" data-deadline="true"><div class="agenda-date"><time datetime="2027-02-13">13/02</time> – <time datetime="2027-02-15">15/02</time></div><div><h2>Matrícula por disciplinas · 1ª etapa (ICTE)</h2><p>Veteranos · Engenharia/ICTE</p><span class="agenda-tag">Prazo acadêmico</span></div></li>
+<li class="agenda-event" data-start="2027-02-16" data-end="2027-02-16" data-semester="2027/1" data-deadline="false"><div class="agenda-date"><time datetime="2027-02-16">16/02</time></div><div><h2>Resultado da matrícula · 2ª etapa</h2><p>Veteranos · Engenharia/ICTE</p></div></li>
+<li class="agenda-event" data-start="2027-02-17" data-end="2027-02-18" data-semester="2027/1" data-deadline="true"><div class="agenda-date"><time datetime="2027-02-17">17/02</time> – <time datetime="2027-02-18">18/02</time></div><div><h2>Repescagem on-line · 3ª etapa</h2><p>Veteranos · Engenharia/ICTE</p><span class="agenda-tag">Prazo acadêmico</span></div></li>
+<li class="agenda-event" data-start="2027-02-19" data-end="2027-02-19" data-semester="2027/1" data-deadline="false"><div class="agenda-date"><time datetime="2027-02-19">19/02</time></div><div><h2>Resultado da repescagem · 4ª etapa</h2><p>Veteranos · Engenharia/ICTE</p></div></li>
+<li class="agenda-event" data-start="2027-02-19" data-end="2027-02-26" data-semester="2027/1" data-deadline="false"><div class="agenda-date"><time datetime="2027-02-19">19/02</time> – <time datetime="2027-02-26">26/02</time></div><div><h2>Validação de matrícula pela coordenação</h2><p>Veteranos · Engenharia/ICTE</p></div></li>
+<li class="agenda-event" data-start="2027-03-01" data-end="2027-03-02" data-semester="2027/1" data-deadline="false"><div class="agenda-date"><time datetime="2027-03-01">01/03</time> – <time datetime="2027-03-02">02/03</time></div><div><h2>Aniversário de Uberaba · feriado e recesso</h2><p>Graduação presencial · sede Uberaba</p></div></li>
+<li class="agenda-event" data-start="2027-03-03" data-end="2027-03-03" data-semester="2027/1" data-deadline="false"><div class="agenda-date"><time datetime="2027-03-03">03/03</time></div><div><h2>Início das aulas · 2027/1</h2><p>Graduação presencial · sede Uberaba</p></div></li>
+<li class="agenda-event" data-start="2027-03-03" data-end="2027-03-03" data-semester="2027/1" data-deadline="false"><div class="agenda-date"><time datetime="2027-03-03">03/03</time></div><div><h2>Recepção de calouros</h2><p>Calouros · sede Uberaba</p></div></li>
+<li class="agenda-event" data-start="2027-03-03" data-end="2027-03-03" data-semester="2027/1" data-deadline="false"><div class="agenda-date"><time datetime="2027-03-03">03/03</time></div><div><h2>Matrícula de alunos especiais no DRCA</h2><p>Alunos especiais · sede Uberaba · 09:00–17:00</p></div></li>
+<li class="agenda-event" data-start="2027-03-25" data-end="2027-03-27" data-semester="2027/1" data-deadline="false"><div class="agenda-date"><time datetime="2027-03-25">25/03</time> – <time datetime="2027-03-27">27/03</time></div><div><h2>Paixão de Cristo · feriado e recesso</h2><p>Graduação presencial · sede Uberaba</p></div></li>
+<li class="agenda-event" data-start="2027-04-05" data-end="2027-04-05" data-semester="2027/1" data-deadline="true"><div class="agenda-date"><time datetime="2027-04-05">05/04</time></div><div><h2>Prazo para cancelar matrícula em componente</h2><p>Graduação presencial · sede Uberaba</p><span class="agenda-tag">Prazo acadêmico</span></div></li>
+<li class="agenda-event" data-start="2027-04-21" data-end="2027-04-21" data-semester="2027/1" data-deadline="false"><div class="agenda-date"><time datetime="2027-04-21">21/04</time></div><div><h2>Tiradentes · feriado</h2><p>Graduação presencial · sede Uberaba</p></div></li>
+<li class="agenda-event" data-start="2027-05-01" data-end="2027-05-01" data-semester="2027/1" data-deadline="false"><div class="agenda-date"><time datetime="2027-05-01">01/05</time></div><div><h2>Dia do Trabalhador · feriado</h2><p>Graduação presencial · sede Uberaba</p></div></li>
+<li class="agenda-event" data-start="2027-05-03" data-end="2027-05-03" data-semester="2027/1" data-deadline="true"><div class="agenda-date"><time datetime="2027-05-03">03/05</time></div><div><h2>Prazo para solicitar trancamento ao DRCA</h2><p>Graduação presencial · sede Uberaba</p><span class="agenda-tag">Prazo acadêmico</span></div></li>
+<li class="agenda-event" data-start="2027-05-17" data-end="2027-05-18" data-semester="2027/1" data-deadline="false"><div class="agenda-date"><time datetime="2027-05-17">17/05</time> – <time datetime="2027-05-18">18/05</time></div><div><h2>Dias letivos reservados à extensão</h2><p>Graduação presencial · sede Uberaba</p></div></li>
+<li class="agenda-event" data-start="2027-05-27" data-end="2027-05-29" data-semester="2027/1" data-deadline="false"><div class="agenda-date"><time datetime="2027-05-27">27/05</time> – <time datetime="2027-05-29">29/05</time></div><div><h2>Corpus Christi · feriado e recesso</h2><p>Graduação presencial · sede Uberaba</p></div></li>
+<li class="agenda-event" data-start="2027-06-28" data-end="2027-07-09" data-semester="2027/1" data-deadline="true"><div class="agenda-date"><time datetime="2027-06-28">28/06</time> – <time datetime="2027-07-09">09/07</time></div><div><h2>Entrega de comprovantes de AACCS e AEXT</h2><p>Graduação presencial · sede Uberaba</p><span class="agenda-tag">Prazo acadêmico</span></div></li>
+<li class="agenda-event" data-start="2027-07-10" data-end="2027-07-10" data-semester="2027/1" data-deadline="false"><div class="agenda-date"><time datetime="2027-07-10">10/07</time></div><div><h2>Encerramento do semestre · 2027/1</h2><p>Graduação presencial · sede Uberaba</p></div></li>
+<li class="agenda-event" data-start="2027-07-12" data-end="2027-07-16" data-semester="2027/1" data-deadline="false"><div class="agenda-date"><time datetime="2027-07-12">12/07</time> – <time datetime="2027-07-16">16/07</time></div><div><h2>Exames finais · 2027/1</h2><p>Graduação presencial · sede Uberaba</p></div></li>
+<li class="agenda-event" data-start="2027-07-26" data-end="2027-07-26" data-semester="2027/2" data-deadline="false"><div class="agenda-date"><time datetime="2027-07-26">26/07</time></div><div><h2>Matrícula por disciplinas · 1ª etapa (ICTE)</h2><p>Veteranos · Engenharia/ICTE</p></div></li>
+<li class="agenda-event" data-start="2027-07-28" data-end="2027-07-29" data-semester="2027/2" data-deadline="true"><div class="agenda-date"><time datetime="2027-07-28">28/07</time> – <time datetime="2027-07-29">29/07</time></div><div><h2>Matrícula por disciplinas · 1ª etapa (ICTE)</h2><p>Veteranos · Engenharia/ICTE</p><span class="agenda-tag">Prazo acadêmico</span></div></li>
+<li class="agenda-event" data-start="2027-07-30" data-end="2027-07-30" data-semester="2027/2" data-deadline="false"><div class="agenda-date"><time datetime="2027-07-30">30/07</time></div><div><h2>Resultado da matrícula · 2ª etapa</h2><p>Veteranos · Engenharia/ICTE</p></div></li>
+<li class="agenda-event" data-start="2027-07-31" data-end="2027-08-01" data-semester="2027/2" data-deadline="true"><div class="agenda-date"><time datetime="2027-07-31">31/07</time> – <time datetime="2027-08-01">01/08</time></div><div><h2>Repescagem on-line · 3ª etapa</h2><p>Veteranos · Engenharia/ICTE</p><span class="agenda-tag">Prazo acadêmico</span></div></li>
+<li class="agenda-event" data-start="2027-08-02" data-end="2027-08-02" data-semester="2027/2" data-deadline="false"><div class="agenda-date"><time datetime="2027-08-02">02/08</time></div><div><h2>Início das aulas · 2027/2</h2><p>Graduação presencial · sede Uberaba</p></div></li>
+<li class="agenda-event" data-start="2027-08-02" data-end="2027-08-02" data-semester="2027/2" data-deadline="false"><div class="agenda-date"><time datetime="2027-08-02">02/08</time></div><div><h2>Recepção de calouros</h2><p>Calouros · sede Uberaba</p></div></li>
+<li class="agenda-event" data-start="2027-08-02" data-end="2027-08-02" data-semester="2027/2" data-deadline="false"><div class="agenda-date"><time datetime="2027-08-02">02/08</time></div><div><h2>Matrícula de alunos especiais no DRCA</h2><p>Alunos especiais · sede Uberaba · 09:00–17:00</p></div></li>
+<li class="agenda-event" data-start="2027-08-02" data-end="2027-08-02" data-semester="2027/2" data-deadline="false"><div class="agenda-date"><time datetime="2027-08-02">02/08</time></div><div><h2>Resultado da repescagem · 4ª etapa</h2><p>Veteranos · Engenharia/ICTE</p></div></li>
+<li class="agenda-event" data-start="2027-08-02" data-end="2027-08-06" data-semester="2027/2" data-deadline="false"><div class="agenda-date"><time datetime="2027-08-02">02/08</time> – <time datetime="2027-08-06">06/08</time></div><div><h2>Validação de matrícula pela coordenação</h2><p>Veteranos · Engenharia/ICTE</p></div></li>
+<li class="agenda-event" data-start="2027-08-15" data-end="2027-08-15" data-semester="2027/2" data-deadline="false"><div class="agenda-date"><time datetime="2027-08-15">15/08</time></div><div><h2>Nossa Senhora D’Abadia · feriado municipal</h2><p>Graduação presencial · sede Uberaba</p></div></li>
+<li class="agenda-event" data-start="2027-08-31" data-end="2027-08-31" data-semester="2027/2" data-deadline="true"><div class="agenda-date"><time datetime="2027-08-31">31/08</time></div><div><h2>Prazo para cancelar matrícula em componente</h2><p>Graduação presencial · sede Uberaba</p><span class="agenda-tag">Prazo acadêmico</span></div></li>
+<li class="agenda-event" data-start="2027-09-06" data-end="2027-09-07" data-semester="2027/2" data-deadline="false"><div class="agenda-date"><time datetime="2027-09-06">06/09</time> – <time datetime="2027-09-07">07/09</time></div><div><h2>Independência do Brasil · feriado e recesso</h2><p>Graduação presencial · sede Uberaba</p></div></li>
+<li class="agenda-event" data-start="2027-09-23" data-end="2027-09-25" data-semester="2027/2" data-deadline="false"><div class="agenda-date"><time datetime="2027-09-23">23/09</time> – <time datetime="2027-09-25">25/09</time></div><div><h2>Dias letivos reservados à extensão</h2><p>Graduação presencial · sede Uberaba</p></div></li>
+<li class="agenda-event" data-start="2027-09-30" data-end="2027-09-30" data-semester="2027/2" data-deadline="true"><div class="agenda-date"><time datetime="2027-09-30">30/09</time></div><div><h2>Prazo para solicitar trancamento ao DRCA</h2><p>Graduação presencial · sede Uberaba</p><span class="agenda-tag">Prazo acadêmico</span></div></li>
+<li class="agenda-event" data-start="2027-10-11" data-end="2027-10-12" data-semester="2027/2" data-deadline="false"><div class="agenda-date"><time datetime="2027-10-11">11/10</time> – <time datetime="2027-10-12">12/10</time></div><div><h2>Nossa Senhora Aparecida · feriado e recesso</h2><p>Graduação presencial · sede Uberaba</p></div></li>
+<li class="agenda-event" data-start="2027-10-28" data-end="2027-10-28" data-semester="2027/2" data-deadline="false"><div class="agenda-date"><time datetime="2027-10-28">28/10</time></div><div><h2>Dia do Servidor Público · feriado</h2><p>Graduação presencial · sede Uberaba</p></div></li>
+<li class="agenda-event" data-start="2027-11-01" data-end="2027-11-02" data-semester="2027/2" data-deadline="false"><div class="agenda-date"><time datetime="2027-11-01">01/11</time> – <time datetime="2027-11-02">02/11</time></div><div><h2>Finados · feriado e recesso</h2><p>Graduação presencial · sede Uberaba</p></div></li>
+<li class="agenda-event" data-start="2027-11-15" data-end="2027-11-15" data-semester="2027/2" data-deadline="false"><div class="agenda-date"><time datetime="2027-11-15">15/11</time></div><div><h2>Proclamação da República · feriado</h2><p>Graduação presencial · sede Uberaba</p></div></li>
+<li class="agenda-event" data-start="2027-11-20" data-end="2027-11-20" data-semester="2027/2" data-deadline="false"><div class="agenda-date"><time datetime="2027-11-20">20/11</time></div><div><h2>Dia da Consciência Negra · feriado</h2><p>Graduação presencial · sede Uberaba</p></div></li>
+<li class="agenda-event" data-start="2027-11-22" data-end="2027-12-03" data-semester="2027/2" data-deadline="true"><div class="agenda-date"><time datetime="2027-11-22">22/11</time> – <time datetime="2027-12-03">03/12</time></div><div><h2>Entrega de comprovantes de AACCS e AEXT</h2><p>Graduação presencial · sede Uberaba</p><span class="agenda-tag">Prazo acadêmico</span></div></li>
+<li class="agenda-event" data-start="2027-12-13" data-end="2027-12-13" data-semester="2027/2" data-deadline="false"><div class="agenda-date"><time datetime="2027-12-13">13/12</time></div><div><h2>Encerramento do semestre · 2027/2</h2><p>Graduação presencial · sede Uberaba</p></div></li>
+<li class="agenda-event" data-start="2027-12-14" data-end="2027-12-20" data-semester="2027/2" data-deadline="false"><div class="agenda-date"><time datetime="2027-12-14">14/12</time> – <time datetime="2027-12-20">20/12</time></div><div><h2>Exames finais · 2027/2</h2><p>Graduação presencial · sede Uberaba</p></div></li>
+<li class="agenda-event" data-start="2027-12-25" data-end="2027-12-25" data-semester="2027/2" data-deadline="false"><div class="agenda-date"><time datetime="2027-12-25">25/12</time></div><div><h2>Natal · feriado</h2><p>Graduação presencial · sede Uberaba</p></div></li>
+</ul>
+<!-- agenda-events:end -->
+  </section>
+</main>
+<!-- shared-footer:start -->
+<footer class="site-footer"><div class="site-footer-inner"><div><a class="site-brand" href="../index.html" aria-label="Projeto GAIA — início"><img src="../assets/images/marca/gaia-symbol-dark.svg" alt="" width="44" height="44"><span>GAIA<small>PROJETO · UFTM</small></span></a><p class="footer-description">Projeto GAIA · Robótica e Eletroquad.<br>Universidade Federal do Triângulo Mineiro · Uberaba, MG</p></div><div class="site-footer-links" aria-label="Links do rodapé"><a href="aprenda.html">Aprenda</a><a href="agenda.html">Agenda 2027</a><a href="https://gaiarobotca.github.io/portal-gaia/">Portal dos membros</a><a href="patrocine.html">Apoie o projeto</a><a href="contato.html">Contato</a><a href="https://www.instagram.com/gaia.robotica/" target="_blank" rel="noopener noreferrer">Instagram ↗</a><a href="https://github.com/GaiaRobotca/gaiarobotica-new.github.io" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="portal.html">Todos os links</a></div></div><p class="site-footer-note">GAIA · Desde 2023 · Conhecimento que vira projeto.<span class="site-credit">Colaboração e desenvolvimento do site: <a href="https://github.com/Pedronsjaja" target="_blank" rel="noopener noreferrer">Pedro H. Soares</a>.</span></p></footer>
+<!-- shared-footer:end -->
+</body>
+</html>
